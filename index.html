@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Наши презентации | Psychology</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9fc;
+    color: #393247;
+    padding: 30px 20px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 35px rgba(80, 65, 100, 0.07);
+}
+
+/* Шапка */
+
+.header {
+    background: #f0edf7;
+    padding: 40px;
+}
+
+.logo {
+    color: #827694;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.header p {
+    color: #70677f;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.subtitle {
+    margin-top: 20px;
+    color: #827694;
+    font-size: 13px;
+}
+
+/* Список */
+
+.presentations {
+    padding: 15px 35px;
+}
+
+.presentation {
+    border-bottom: 1px solid #eeeaf2;
+}
+
+.presentation-header {
+    padding: 25px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.presentation-header:hover {
+    padding-left: 8px;
+}
+
+.presentation-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    background: #f2eff8;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.number {
+    color: #a398b2;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.presentation h2 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.author {
+    margin-top: 10px;
+    color: #716a78;
+    font-size: 13px;
+}
+
+.date {
+    color: #968e9a;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* Стрелка */
+
+.arrow {
+    margin-left: auto;
+    color: #968e9a;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.presentation.active .arrow {
+    transform: rotate(180deg);
+}
+
+/* Дополнительная информация */
+
+.details {
+    display: none;
+    padding: 0 0 28px 63px;
+    animation: fadeIn 0.25s ease;
+}
+
+.presentation.active .details {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.description-title {
+    color: #827694;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #655e6d;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.materials-title {
+    color: #827694;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.material {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #f5f2f9;
+    color: #655a72;
+
+    padding: 10px 14px;
+    border-radius: 10px;
+
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: 0.25s;
+
+    margin-bottom: 10px;
+}
+
+.material:hover {
+    background: #ebe6f3;
+    transform: translateY(-1px);
+}
+
+/* Подвал */
+
+.footer {
+    background: #f8f6fa;
+    text-align: center;
+    padding: 25px;
+    color: #756c7d;
+    font-size: 12px;
+}
+
+.footer-icon {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .header {
+        padding: 28px 22px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .presentations {
+        padding: 10px 20px;
+    }
+
+    .presentation h2 {
+        font-size: 15px;
+    }
+
+    .details {
+        padding-left: 0;
+        padding-bottom: 25px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+    <!-- Шапка -->
+
+    <header class="header">
+
+        <div class="logo">
+            PSYCHOLOGY · GROUP ARCHIVE · POO
+        </div>
+
+        <h1>Наши презентации</h1>
+
+        <p>
+            Коллекция учебных работ нашей группы
+            по психологии.
+        </p>
+
+        <div class="subtitle">
+            📖 Знания · Исследования · Идеи
+        </div>
+
+    </header>
+
+
+    <!-- Презентации -->
+
+    <main class="presentations">
+
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 1 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        🧠
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 01
+                        </div>
+
+                        <h2>
+                            <a href="presentations\Psihologiya-kak-nauka.pdf"
+                            target="_blank">
+                            Психология как наука
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Автор: Сибель Максим
+                        </div>
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Дополнительная информация -->
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В данной презентации рассматривается
+                    психология как наука, основные понятия,
+                    предмет психологии и основные методы
+                    изучения психических процессов.
+
+                </div>
+
+
+                <!-- Дополнительные материалы -->
+
+                <div class="materials-title">
+                    Дополнительные материалы №1, Полторацкой Анастасии и Пацан Марии
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/psikh_17-18_Patsan_Poltoratskaya.pdf"
+                    target="_blank"
+                >
+                    📄 Презентация. Становление психологии в 17-18 веках
+                </a>
+                <a
+                    class="material"
+                    href="presentations/psikhologia_17-18_vek_doklad.pdf"
+                    target="_blank"
+                >
+                    📄 Доклад. Становление психологии в 17-18 веках
+ 
+                </a>
+                
+                <div class="materials-title">
+                    Дополнительные материалы №2, Федькина Полина и Терёхина Елизавета
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/Psikhologia_kak_nauka_Metodologia.pdf"
+                    target="_blank"
+                >
+                    📄 Презентация. Психология как наука. Методология
+                </a>
+            </div>
+
+        </article>
+
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 2 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        👥
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 02
+                        </div>
+
+                        <h2>
+                            <a href="Foto\Pysto.jpg"
+                            target="_blank">
+                            Сфера, структуры личности
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Автор: Алиев Юсуф
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    Еще придумывается
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 3 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        💭
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 03
+                        </div>
+
+                        <h2>
+                            <a href="Foto/Pysto.jpg"
+                            target="_blank">
+                            Интеллект
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Автор: Жукова София
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В процессе
+
+                </div>
+
+
+                <!--
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/lichnost-dopolnenie.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+                -->
+
+            </div>
+
+        </article>
+
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 4 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        🌱
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 04
+                        </div>
+
+                        <h2>
+                            <a href="presentations/Individualno-tipologicheskie_osobennosti_v_strukture_lichnosti.pdf"
+                            target="_blank">
+                            Индивидуально-типологические особенности в структуре личности
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Авторы: Федькина Полина и Терёхина Елизавета
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В процессе
+
+                </div>
+
+                
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/Dopolnenia_Ind-tipo.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+                
+            </div>
+
+        </article>
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 5 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        💭
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 05
+                        </div>
+
+                        <h2>
+                            <a href="presentations/emots_volevaya_sfera_Patsan_Poltoratskaya.pdf"
+                            target="_blank">
+                            Эмоциально волевая сфера
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Авторы: Пацан Мария и Полторацкая Анастасия
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В процессе
+
+                </div>
+
+
+                
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/evs_doklad.pdf"
+                    target="_blank"
+                >
+                    📄 Доклад(План выступления)
+                </a>
+                
+
+            </div>
+            
+        </article>
+        
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 6 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        💭
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 06
+                        </div>
+
+                        <h2>
+                            <a href="Foto/Pysto.jpg"
+                            target="_blank">
+                            Психология общения и межличностных отношений
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Авторы: Сидоренко Алеся и Бердукова Амалия
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В процессе
+
+                </div>
+
+
+                <!--
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/lichnost-dopolnenie.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+                -->
+
+            </div>
+
+        </article>
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 7 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        💭
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 07
+                        </div>
+
+                        <h2>
+                            <a href="Foto/Pysto.jpg"
+                            target="_blank">
+                            Рефлексивная сфера. Сознание
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Авторы: Мацухов Алхан и Бахышов Солтан
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В процессе
+
+                </div>
+
+
+                <!--
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/lichnost-dopolnenie.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+                -->
+
+            </div>
+
+        </article>
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 8 -->
+        <!-- ========================= -->
+
+        <article class="presentation">
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        💭
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 08
+                        </div>
+
+                        <h2>
+                            <a href="Foto/Pysto.jpg"
+                            target="_blank">
+                            Психология групп
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Автор: Григорьев Артём
+                        </div>
+
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+                    В процессе
+                </div>
+
+
+                
+                <div class="materials-title">
+                    Дополнительные материалы №1, Полторацкой Анастасии и Пацан Марии
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/bolshie_sots_gruppy.pdf"
+                    target="_blank"
+                >
+                    📄 Презентация. Психология больших социальных групп
+                </a>
+                <a
+                    class="material"
+                    href="presentations/Psikhologia_bolshikh_sots_grupp_doklad.pdf"
+                    target="_blank"
+                >
+                    📄 Доклад. Психология больших социальных групп
+                </a>
+                <div class="materials-title">
+                    Дополнительные материалы №2, Иван(Хз какая фамилия)
+                </div>
+                 <a
+                    class="material"
+                    href="Foto/Pysto.jpg"
+                    target="_blank"
+                >
+                    📄 Презентация. Психология малых социальных групп
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+    </main>
+
+
+    <!-- Подвал -->
+
+    <footer class="footer">
+
+        <div class="footer-icon">
+            🌸
+        </div>
+
+        Создано нашей группой с любовью к психологии
+
+    </footer>
+
+</div>
+
+
+<script>
+
+function togglePresentation(header) {
+
+    const presentation =
+        header.parentElement;
+
+    presentation.classList.toggle("active");
+
+}
+
+</script>
+
+</body>
+</html>
