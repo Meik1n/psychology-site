@@ -1,9 +1,10 @@
-
+```html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Наши презентации | Psychology</title>
 
 <style>
@@ -67,14 +68,17 @@ body {
 }
 
 .presentation {
-    padding: 25px 0;
     border-bottom: 1px solid #eeeaf2;
+}
+
+.presentation-header {
+    padding: 25px 0;
+    cursor: pointer;
     transition: 0.3s;
 }
 
-.presentation:hover {
-    background: #faf8fd;
-    padding-left: 10px;
+.presentation-header:hover {
+    padding-left: 8px;
 }
 
 .presentation-top {
@@ -88,9 +92,11 @@ body {
     height: 48px;
     background: #f2eff8;
     border-radius: 12px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     font-size: 23px;
     flex-shrink: 0;
 }
@@ -108,7 +114,7 @@ body {
 }
 
 .author {
-    margin-top: 15px;
+    margin-top: 10px;
     color: #716a78;
     font-size: 13px;
 }
@@ -116,17 +122,89 @@ body {
 .date {
     color: #968e9a;
     font-size: 12px;
-    margin-top: 9px;
+    margin-top: 7px;
 }
 
-.tag {
-    display: inline-block;
-    background: #f2eff8;
+/* Стрелка */
+
+.arrow {
+    margin-left: auto;
+    color: #968e9a;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.presentation.active .arrow {
+    transform: rotate(180deg);
+}
+
+/* Дополнительная информация */
+
+.details {
+    display: none;
+    padding: 0 0 28px 63px;
+    animation: fadeIn 0.25s ease;
+}
+
+.presentation.active .details {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.description-title {
     color: #827694;
-    padding: 6px 12px;
-    border-radius: 20px;
     font-size: 11px;
-    margin-top: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #655e6d;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.materials-title {
+    color: #827694;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.material {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #f5f2f9;
+    color: #655a72;
+
+    padding: 10px 14px;
+    border-radius: 10px;
+
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: 0.25s;
+}
+
+.material:hover {
+    background: #ebe6f3;
+    transform: translateY(-1px);
 }
 
 /* Подвал */
@@ -147,6 +225,7 @@ body {
 /* Мобильная версия */
 
 @media (max-width: 600px) {
+
     body {
         padding: 12px;
     }
@@ -166,15 +245,24 @@ body {
     .presentation h2 {
         font-size: 15px;
     }
+
+    .details {
+        padding-left: 0;
+        padding-bottom: 25px;
+    }
 }
 </style>
 </head>
+
 
 <body>
 
 <div class="container">
 
+    <!-- Шапка -->
+
     <header class="header">
+
         <div class="logo">
             PSYCHOLOGY · GROUP ARCHIVE · POO
         </div>
@@ -189,103 +277,366 @@ body {
         <div class="subtitle">
             📖 Знания · Исследования · Идеи
         </div>
+
     </header>
 
-    <main class="presentations" id="presentations">
 
-        <!-- Презентация 1 -->
+    <!-- Презентации -->
+
+    <main class="presentations">
+
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 1 -->
+        <!-- ========================= -->
+
         <article class="presentation">
-            <div class="presentation-top">
-                <div class="icon">🧠</div>
-                <div>
-                    <div class="number">ПРЕЗЕНТАЦИЯ № 01</div>
-                    <h2>
-                        <a href="presentations/Psihologiya-kak-nauka.pdf"
-                          target="_blank">
-                          Общая психология
-                        </a>
-                    </h2>
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        🧠
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 01
+                        </div>
+
+                        <h2>
+                            <a href="presentations\Psihologiya-kak-nauka.pdf"
+                            target="_blank">
+
+                            
+                            Психология как наука
+                            </a>
+                        </h2>
+
+                        <div class="author">
+                            Автор: Сибель Максим
+                        </div>
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
                 </div>
+
             </div>
 
-            <div class="author">
-                ♡ Автор: Сибель Максим
+
+            <!-- Дополнительная информация -->
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В данной презентации рассматривается
+                    психология как наука, основные понятия,
+                    предмет психологии и основные методы
+                    изучения психических процессов.
+
+                </div>
+
+
+                <!-- Дополнительные материалы -->
+
+                <div class="materials-title">
+                    Дополнительные материалы №1, Полтарацской Анастасии и Пацан Марии
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/psikhologia_17-18_vek_doklad.pdf"
+                    target="_blank"
+                >
+                    📄 Доклад. Становление психологии в 17-18 веках
+ 
+                </a>
+                <a
+                    class="material"
+                    href="presentations/psikh_17-18_Patsan_Poltoratskaya.pdf"
+                    target="_blank"
+                >
+                    📄 Презентация. Становление психологии в 17-18 веках
+                </a>
             </div>
 
-            <span class="tag">Основы психологии</span>
         </article>
 
-        <!-- Презентация 2 -->
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 2 -->
+        <!-- ========================= -->
+
         <article class="presentation">
-            <div class="presentation-top">
-                <div class="icon">👥</div>
-                <div>
-                    <div class="number">ПРЕЗЕНТАЦИЯ № 02</div>
-                    <h2>Социальная психология</h2>
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        👥
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 02
+                        </div>
+
+                        <h2>
+                            Социальная психология
+                        </h2>
+
+                        <div class="author">
+                            Автор: Мария Петрова
+                        </div>
+
+                        <div class="date">
+                            18 октября 2026
+                        </div>
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
                 </div>
+
             </div>
 
-            <div class="author">
-                ♡ Автор: Мария Петрова
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    Презентация посвящена взаимодействию
+                    человека с обществом, социальным группам,
+                    межличностным отношениям и влиянию
+                    окружающих на поведение человека.
+
+                </div>
+
+
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/socialnaya-dopolnenie.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+
             </div>
 
-            <div class="date">
-                18 октября 2026
-            </div>
-
-            <span class="tag">Общество и личность</span>
         </article>
 
-        <!-- Презентация 3 -->
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 3 -->
+        <!-- ========================= -->
+
         <article class="presentation">
-            <div class="presentation-top">
-                <div class="icon">💭</div>
-                <div>
-                    <div class="number">ПРЕЗЕНТАЦИЯ № 03</div>
-                    <h2>Психология личности</h2>
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        💭
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 03
+                        </div>
+
+                        <h2>
+                            Психология личности
+                        </h2>
+
+                        <div class="author">
+                            Автор: Екатерина Смирнова
+                        </div>
+
+                        <div class="date">
+                            25 октября 2026
+                        </div>
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
                 </div>
+
             </div>
 
-            <div class="author">
-                ♡ Автор: Екатерина Смирнова
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    Материал посвящён понятию личности,
+                    особенностям характера, темперамента,
+                    мотивации и индивидуальным различиям
+                    между людьми.
+
+                </div>
+
+
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/lichnost-dopolnenie.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+
             </div>
 
-            <div class="date">
-                25 октября 2026
-            </div>
-
-            <span class="tag">Личность</span>
         </article>
 
-        <!-- Презентация 4 -->
+
+        <!-- ========================= -->
+        <!-- ПРЕЗЕНТАЦИЯ 4 -->
+        <!-- ========================= -->
+
         <article class="presentation">
-            <div class="presentation-top">
-                <div class="icon">🌱</div>
-                <div>
-                    <div class="number">ПРЕЗЕНТАЦИЯ № 04</div>
-                    <h2>Возрастная психология</h2>
+
+            <div class="presentation-header"
+                 onclick="togglePresentation(this)">
+
+                <div class="presentation-top">
+
+                    <div class="icon">
+                        🌱
+                    </div>
+
+                    <div>
+
+                        <div class="number">
+                            ПРЕЗЕНТАЦИЯ № 04
+                        </div>
+
+                        <h2>
+                            Возрастная психология
+                        </h2>
+
+                        <div class="author">
+                            Автор: Александр Козлов
+                        </div>
+
+                        <div class="date">
+                            2 ноября 2026
+                        </div>
+
+                    </div>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
                 </div>
+
             </div>
 
-            <div class="author">
-                ♡ Автор: Александр Козлов
+
+            <div class="details">
+
+                <div class="description-title">
+                    Краткое описание
+                </div>
+
+                <div class="description">
+
+                    В презентации рассматриваются основные
+                    этапы психического развития человека,
+                    возрастные особенности и изменения
+                    личности на разных этапах жизни.
+
+                </div>
+
+
+                <div class="materials-title">
+                    Дополнительные материалы
+                </div>
+
+                <a
+                    class="material"
+                    href="presentations/vozrastnaya-dopolnenie.pdf"
+                    target="_blank"
+                >
+                    📄 Дополнительная презентация
+                </a>
+
             </div>
 
-            <div class="date">
-                2 ноября 2026
-            </div>
-
-            <span class="tag">Развитие человека</span>
         </article>
+
 
     </main>
 
+
+    <!-- Подвал -->
+
     <footer class="footer">
-        <div class="footer-icon">🌸</div>
+
+        <div class="footer-icon">
+            🌸
+        </div>
+
         Создано нашей группой с любовью к психологии
+
     </footer>
 
 </div>
 
+
+<script>
+
+function togglePresentation(header) {
+
+    const presentation =
+        header.parentElement;
+
+    presentation.classList.toggle("active");
+
+}
+
+</script>
+
 </body>
 </html>
+```
